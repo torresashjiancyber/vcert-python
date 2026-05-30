@@ -164,3 +164,10 @@ venv3
 venv27
 vcert/example_cert.py
 credentials
+
+# Test artifacts
+cert.key
+cert.pem
+test_json_serialization.json
+test_yaml_serialization.yaml
+vcert_python_ssh_*

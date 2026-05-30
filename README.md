@@ -105,6 +105,20 @@ NOTE: While developing with vcert-python, it is helpful if you are using a virtu
 install the vcert-python library from source in development mode with `pip install --editable`.
 See https://packaging.python.org/guides/installing-using-pip-and-virtual-environments/
 
+### Dependency Management
+
+This project uses [pip-tools](https://github.com/jazzband/pip-tools) to manage dependencies with pinned versions and cryptographic hashes for supply chain security.
+
+- **requirements.in** and **requirements-build.in**: Source files listing direct dependencies
+- **requirements.txt** and **requirements-build.txt**: Auto-generated lockfiles with all transitive dependencies and SHA256 hashes
+
+To update dependencies:
+1. Modify the `.in` files to add/update/remove dependencies
+2. Run `make lock-deps` to regenerate the lockfiles
+3. Commit both `.in` and `.txt` files
+
+The lockfiles ensure reproducible builds and verify package integrity against supply chain attacks.
+
 ## Version History
 
 [Check version history here](https://github.com/Venafi/vcert-python/blob/master/docs/version_history.md)

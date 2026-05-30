@@ -1,0 +1,8 @@
+# Build and test dependencies for vcert-python
+# Use pip-compile to generate requirements-build.txt from this file:
+#   pip-compile --generate-hashes requirements-build.in
+pip==25.0.1
+pytest==7.4.3
+pytest-cov==4.1.0
+safety==2.3.5
+bandit==1.7.7

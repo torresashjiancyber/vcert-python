@@ -21,3 +21,13 @@ publish:
 	rm -rf dist/
 	python3 setup.py sdist bdist_wheel
 	twine upload dist/*
+
+# Dependency management targets
+# Update locked dependencies with hashes after modifying .in files
+lock-deps:
+	pip-compile --generate-hashes requirements.in
+	pip-compile --generate-hashes requirements-build.in
+
+# Install pip-tools for dependency management
+install-pip-tools:
+	pip install pip-tools
