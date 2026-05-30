@@ -1,0 +1,25 @@
+defaults:
+  keyPair: {ellipticCurve: P521, keyType: RSA, rsaKeySize: 2048}
+  subject:
+    country: US
+    locality: Salt Lake City
+    org: OSS Venafi, Inc.
+    orgUnits: [Customer Support, Professional Services]
+    state: Utah
+policy:
+  certificateAuthority: BUILTIN\Built-In CA\Default Product
+  domains: [vfidev.com, vfidev.net, venafi.example]
+  keyPair:
+    ellipticCurves: [P521]
+    keyTypes: [RSA]
+    reuseAllowed: false
+    rsaKeySizes: [2048, 4096]
+  subject:
+    countries: [US]
+    localities: [Salt Lake City]
+    orgUnits: [Customer Support, Professional Services]
+    orgs: ['OSS Venafi, Inc.']
+    states: [Utah]
+  subjectAltNames: {dnsAllowed: true, emailAllowed: false, ipAllowed: false, 
+      upnAllowed: false, uriAllowed: false}
+  wildcardAllowed: true

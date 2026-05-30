@@ -1,0 +1,66 @@
+{
+    "policy": {
+        "domains": [
+            "vfidev.com",
+            "vfidev.net",
+            "venafi.example"
+        ],
+        "wildcardAllowed": true,
+        "certificateAuthority": "BUILTIN\\Built-In CA\\Default Product",
+        "subject": {
+            "orgs": [
+                "OSS Venafi, Inc."
+            ],
+            "orgUnits": [
+                "Customer Support",
+                "Professional Services"
+            ],
+            "localities": [
+                "Salt Lake City"
+            ],
+            "states": [
+                "Utah"
+            ],
+            "countries": [
+                "US"
+            ]
+        },
+        "keyPair": {
+            "keyTypes": [
+                "RSA"
+            ],
+            "rsaKeySizes": [
+                2048,
+                4096
+            ],
+            "ellipticCurves": [
+                "P521"
+            ],
+            "reuseAllowed": false
+        },
+        "subjectAltNames": {
+            "dnsAllowed": true,
+            "emailAllowed": false,
+            "ipAllowed": false,
+            "upnAllowed": false,
+            "uriAllowed": false
+        }
+    },
+    "defaults": {
+        "subject": {
+            "org": "OSS Venafi, Inc.",
+            "orgUnits": [
+                "Customer Support",
+                "Professional Services"
+            ],
+            "locality": "Salt Lake City",
+            "state": "Utah",
+            "country": "US"
+        },
+        "keyPair": {
+            "keyType": "RSA",
+            "rsaKeySize": 2048,
+            "ellipticCurve": "P521"
+        }
+    }
+}
