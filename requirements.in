@@ -1,0 +1,9 @@
+# Direct dependencies for vcert-python
+# Use pip-compile to generate requirements.txt from this file:
+#   pip-compile --generate-hashes requirements.in
+requests==2.32.4
+python-dateutil==2.8.2
+cryptography==45.0.7
+six==1.17.0
+ruamel.yaml==0.18.13
+pynacl==1.5.0
